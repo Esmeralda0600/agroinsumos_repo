@@ -1,0 +1,21 @@
+# MongoDB internal data
+mongo/data/
+mongo/journal/
+mongo/diagnostic.data/
+mongo/WiredTiger*
+mongo/*.wt
+mongo/*.lock
+mongo/*.bson
+
+# Node
+node_modules/
+
+# Env files
+.env
+.env.local
+
+# Logs
+*.log
+
+# Docker volumes
+**/data/
